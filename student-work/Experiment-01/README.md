@@ -15,3 +15,6 @@ GIT OPERATIONS:
 8. Merge
 
 RESULT: Git operation were successfully performed.
+This conent was added using a separate Git branch.
+Branch name: feature-update
+Propose: to demonstrate Git branching.
